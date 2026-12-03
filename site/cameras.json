@@ -28,7 +28,7 @@
       "matchTerms": [
         "한강"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.115Z"
+      "lastAttemptAt": "2026-12-03T19:29:32.908Z"
     },
     {
       "id": "busan-haeundae",
@@ -58,7 +58,7 @@
       "matchTerms": [
         "haeundae"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.146Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.075Z"
     },
     {
       "id": "busan-songjeong",
@@ -88,7 +88,7 @@
       "matchTerms": [
         "송정"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.147Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.076Z"
     },
     {
       "id": "jeju-beaches",
@@ -118,7 +118,7 @@
       "matchTerms": [
         "제주"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.147Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.077Z"
     },
     {
       "id": "bali-jimbaran",
@@ -148,7 +148,7 @@
       "matchTerms": [
         "jimbaran"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.148Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.077Z"
     },
     {
       "id": "hawaii-waikiki",
@@ -178,7 +178,7 @@
       "matchTerms": [
         "waikiki"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.148Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.078Z"
     },
     {
       "id": "hawaii-pipeline",
@@ -208,7 +208,7 @@
       "matchTerms": [
         "pipeline"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.388Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.953Z"
     },
     {
       "id": "samui-crystal-bay",
@@ -239,7 +239,7 @@
         "crystal",
         "bay"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.389Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.953Z"
     },
     {
       "id": "venice-san-marco",
@@ -270,7 +270,7 @@
         "san",
         "marco"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.390Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.954Z"
     },
     {
       "id": "sydney-harbour",
@@ -301,7 +301,7 @@
         "sydney",
         "harbour"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.392Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.954Z"
     },
     {
       "id": "cape-town-muizenberg",
@@ -331,7 +331,7 @@
       "matchTerms": [
         "muizenberg"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.393Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.954Z"
     },
     {
       "id": "rio-copacabana",
@@ -361,7 +361,7 @@
       "matchTerms": [
         "copacabana"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.393Z"
+      "lastAttemptAt": "2026-12-03T19:29:33.954Z"
     },
     {
       "id": "lucerne",
@@ -391,7 +391,7 @@
       "matchTerms": [
         "lucerne"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.595Z"
+      "lastAttemptAt": "2026-12-03T19:29:35.608Z"
     },
     {
       "id": "kamakura-shichirigahama",
@@ -421,7 +421,7 @@
       "matchTerms": [
         "七里ヶ浜"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.596Z"
+      "lastAttemptAt": "2026-12-03T19:29:35.608Z"
     },
     {
       "id": "banff-spray-valley",
@@ -452,7 +452,7 @@
         "spray",
         "valley"
       ],
-      "lastAttemptAt": "2026-12-02T15:04:42.597Z"
+      "lastAttemptAt": "2026-12-03T19:29:35.609Z"
     },
     {
       "id": "dublin-temple-bar",
@@ -482,7 +482,7 @@
       "broadcaster": "EarthCam",
       "lastCheckedAt": "2026-09-08T22:12:50.862Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.597Z"
+      "lastAttemptAt": "2026-12-03T19:29:35.609Z"
     },
     {
       "id": "london-abbey-road",
@@ -513,7 +513,7 @@
       "broadcaster": "EarthCam",
       "lastCheckedAt": "2026-09-08T22:12:50.819Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.598Z"
+      "lastAttemptAt": "2026-12-03T19:29:35.609Z"
     },
     {
       "id": "venice-guglie",
@@ -543,7 +543,7 @@
       "broadcaster": "I Love You Venice",
       "lastCheckedAt": "2026-09-08T22:12:50.727Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.598Z"
+      "lastAttemptAt": "2026-12-03T19:29:35.609Z"
     },
     {
       "id": "venice-dorsoduro",
@@ -573,7 +573,7 @@
       "broadcaster": "I Love You Venice",
       "lastCheckedAt": "2026-09-08T22:12:51.492Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.824Z"
+      "lastAttemptAt": "2026-12-03T19:29:36.763Z"
     },
     {
       "id": "amsterdam-dam",
@@ -604,7 +604,7 @@
       "broadcaster": "Now4Rent",
       "lastCheckedAt": "2026-09-08T22:12:51.477Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.825Z"
+      "lastAttemptAt": "2026-12-03T19:29:36.763Z"
     },
     {
       "id": "rovaniemi-santa",
@@ -635,7 +635,7 @@
       "broadcaster": "City of Rovaniemi",
       "lastCheckedAt": "2026-09-08T22:12:51.485Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.825Z"
+      "lastAttemptAt": "2026-12-03T19:29:36.763Z"
     },
     {
       "id": "taipei-xiangshan",
@@ -665,7 +665,7 @@
       "broadcaster": "Taipei Travel Live Cam  台北觀光即時影像",
       "lastCheckedAt": "2026-09-08T22:12:51.544Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.826Z"
+      "lastAttemptAt": "2026-12-03T19:29:36.763Z"
     },
     {
       "id": "taipei-bishan",
@@ -695,7 +695,7 @@
       "broadcaster": "Taipei Travel Live Cam  台北觀光即時影像",
       "lastCheckedAt": "2026-09-08T22:12:51.464Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.826Z"
+      "lastAttemptAt": "2026-12-03T19:29:36.763Z"
     },
     {
       "id": "taoyuan-daxi",
@@ -725,7 +725,7 @@
       "broadcaster": "遊桃園 Taoyuan Travel",
       "lastCheckedAt": "2026-09-08T22:12:51.671Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:42.826Z"
+      "lastAttemptAt": "2026-12-03T19:29:36.763Z"
     },
     {
       "id": "taipei-jiantanshan",
@@ -755,7 +755,7 @@
       "broadcaster": "Taipei Travel Live Cam  台北觀光即時影像",
       "lastCheckedAt": "2026-09-08T22:12:52.369Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.038Z"
+      "lastAttemptAt": "2026-12-03T19:29:37.425Z"
     },
     {
       "id": "tokyo-kabukicho",
@@ -785,7 +785,7 @@
       "broadcaster": "歌舞伎町 ライブ ちゃんねる『 Kabukicho Live Channel 』",
       "lastCheckedAt": "2026-09-08T22:12:52.202Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.039Z"
+      "lastAttemptAt": "2026-12-03T19:29:37.426Z"
     },
     {
       "id": "leavenworth",
@@ -815,7 +815,7 @@
       "broadcaster": "Visit Leavenworth",
       "lastCheckedAt": "2026-09-08T22:12:52.377Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.040Z"
+      "lastAttemptAt": "2026-12-03T19:29:37.426Z"
     },
     {
       "id": "namib-waterhole",
@@ -846,7 +846,7 @@
       "broadcaster": "NamibiaCam",
       "lastCheckedAt": "2026-09-08T22:12:52.321Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.040Z"
+      "lastAttemptAt": "2026-12-03T19:29:37.426Z"
     },
     {
       "id": "etosha-okaukuejo",
@@ -876,7 +876,7 @@
       "broadcaster": "Namibia Wildlife Resorts",
       "lastCheckedAt": "2026-09-08T22:12:52.423Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.041Z"
+      "lastAttemptAt": "2026-12-03T19:29:37.426Z"
     },
     {
       "id": "kenya-ol-donyo",
@@ -906,7 +906,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:52.406Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.041Z"
+      "lastAttemptAt": "2026-12-03T19:29:37.426Z"
     },
     {
       "id": "namibia-safarihoek",
@@ -936,7 +936,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-11-27T01:41:39.534Z",
       "verifiedAt": "2026-11-27",
-      "lastAttemptAt": "2026-12-02T15:04:43.339Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.199Z"
     },
     {
       "id": "zimbabwe-linkwasha",
@@ -966,7 +966,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:53.154Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.340Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.199Z"
     },
     {
       "id": "botswana-camelthorn",
@@ -996,7 +996,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:53.049Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.341Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.199Z"
     },
     {
       "id": "namibia-onguma",
@@ -1026,7 +1026,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:52.963Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.341Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.199Z"
     },
     {
       "id": "kenya-mpala",
@@ -1056,7 +1056,7 @@
       "broadcaster": "Explore African Wildlife",
       "lastCheckedAt": "2026-09-08T22:12:52.972Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.342Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.199Z"
     },
     {
       "id": "victoria-falls-waterhole",
@@ -1087,7 +1087,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:53.062Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.342Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.199Z"
     },
     {
       "id": "tembe-elephants",
@@ -1117,7 +1117,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:53.772Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.550Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.989Z"
     },
     {
       "id": "madikwe-tau",
@@ -1147,7 +1147,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:53.819Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.551Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.990Z"
     },
     {
       "id": "katmai-brooks-falls",
@@ -1178,7 +1178,7 @@
       "broadcaster": "Explore Live Nature Cams",
       "lastCheckedAt": "2026-09-08T22:12:53.705Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.551Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.990Z"
     },
     {
       "id": "amboseli-tortilis",
@@ -1208,7 +1208,7 @@
       "broadcaster": "Africam",
       "lastCheckedAt": "2026-09-08T22:12:53.753Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.552Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.990Z"
     },
     {
       "id": "big-bear-eagles",
@@ -1239,7 +1239,7 @@
       "broadcaster": "FOBBV CAM",
       "lastCheckedAt": "2026-09-08T22:12:53.960Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.552Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.990Z"
     },
     {
       "id": "long-beach-tropical-reef",
@@ -1270,7 +1270,7 @@
       "broadcaster": "Explore Live Nature Cams",
       "lastCheckedAt": "2026-09-08T22:12:53.816Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.553Z"
+      "lastAttemptAt": "2026-12-03T19:29:38.990Z"
     },
     {
       "id": "monterey-sharks",
@@ -1300,7 +1300,7 @@
       "broadcaster": "Monterey Bay Aquarium",
       "lastCheckedAt": "2026-10-30T22:15:23.659Z",
       "verifiedAt": "2026-10-30",
-      "lastAttemptAt": "2026-12-02T15:04:43.778Z"
+      "lastAttemptAt": "2026-12-03T19:29:39.806Z"
     },
     {
       "id": "monterey-kelp",
@@ -1331,7 +1331,7 @@
       "broadcaster": "Monterey Bay Aquarium",
       "lastCheckedAt": "2026-09-08T22:12:54.719Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.778Z"
+      "lastAttemptAt": "2026-12-03T19:29:39.806Z"
     },
     {
       "id": "monterey-open-sea",
@@ -1362,7 +1362,7 @@
       "broadcaster": "Monterey Bay Aquarium",
       "lastCheckedAt": "2026-09-08T22:12:54.602Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.779Z"
+      "lastAttemptAt": "2026-12-03T19:29:39.806Z"
     },
     {
       "id": "monterey-jellyfish",
@@ -1392,7 +1392,7 @@
       "broadcaster": "Monterey Bay Aquarium",
       "lastCheckedAt": "2026-09-08T22:12:54.620Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.779Z"
+      "lastAttemptAt": "2026-12-03T19:29:39.806Z"
     },
     {
       "id": "miami-coral-city",
@@ -1423,7 +1423,7 @@
       "broadcaster": "Coral Morphologic",
       "lastCheckedAt": "2026-09-08T22:12:54.641Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.780Z"
+      "lastAttemptAt": "2026-12-03T19:29:39.806Z"
     },
     {
       "id": "curacao-underwater",
@@ -1453,7 +1453,7 @@
       "broadcaster": "SHOWME Caribbean",
       "lastCheckedAt": "2026-09-08T22:12:54.593Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:43.780Z"
+      "lastAttemptAt": "2026-12-03T19:29:39.806Z"
     },
     {
       "id": "vancouver-otters",
@@ -1484,7 +1484,7 @@
       "broadcaster": "Vancouver Aquarium",
       "lastCheckedAt": "2026-09-08T22:12:55.405Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.001Z"
+      "lastAttemptAt": "2026-12-03T19:29:41.114Z"
     },
     {
       "id": "honduras-utopia-reef",
@@ -1515,7 +1515,7 @@
       "broadcaster": "Explore Oceans",
       "lastCheckedAt": "2026-09-08T22:12:55.474Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.002Z"
+      "lastAttemptAt": "2026-12-03T19:29:41.114Z"
     },
     {
       "id": "flagstaff-rail",
@@ -1545,7 +1545,7 @@
       "broadcaster": "Virtual Railfan",
       "lastCheckedAt": "2026-09-08T22:12:55.524Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.002Z"
+      "lastAttemptAt": "2026-12-03T19:29:41.115Z"
     },
     {
       "id": "laplata-rail",
@@ -1576,7 +1576,7 @@
       "broadcaster": "Virtual Railfan",
       "lastCheckedAt": "2026-09-08T22:12:55.472Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.003Z"
+      "lastAttemptAt": "2026-12-03T19:29:41.115Z"
     },
     {
       "id": "prague-rail",
@@ -1607,7 +1607,7 @@
       "broadcaster": "SlowTV",
       "lastCheckedAt": "2026-11-12T23:34:34.893Z",
       "verifiedAt": "2026-11-12",
-      "lastAttemptAt": "2026-12-02T15:04:44.003Z"
+      "lastAttemptAt": "2026-12-03T19:29:41.115Z"
     },
     {
       "id": "revelstoke-rail",
@@ -1637,7 +1637,7 @@
       "broadcaster": "Virtual Railfan",
       "lastCheckedAt": "2026-09-08T22:12:55.527Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.004Z"
+      "lastAttemptAt": "2026-12-03T19:29:41.115Z"
     },
     {
       "id": "havenstreet-rail",
@@ -1667,7 +1667,7 @@
       "broadcaster": "Isle of Wight",
       "lastCheckedAt": "2026-09-08T22:12:56.439Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.233Z"
+      "lastAttemptAt": "2026-12-03T19:29:42.963Z"
     },
     {
       "id": "blue-anchor-rail",
@@ -1698,7 +1698,7 @@
       "broadcaster": "RailcamLive - WSR",
       "lastCheckedAt": "2026-09-08T22:12:56.506Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.234Z"
+      "lastAttemptAt": "2026-12-03T19:29:42.963Z"
     },
     {
       "id": "tokyo-shinjuku-rail",
@@ -1729,7 +1729,7 @@
       "broadcaster": "【LIVE】東京 新宿 鉄道 ライブ Tokyo Shinjuku Live Ch",
       "lastCheckedAt": "2026-11-12T23:34:35.740Z",
       "verifiedAt": "2026-11-12",
-      "lastAttemptAt": "2026-12-02T15:04:44.235Z"
+      "lastAttemptAt": "2026-12-03T19:29:42.963Z"
     },
     {
       "id": "olympia-rail",
@@ -1759,7 +1759,7 @@
       "broadcaster": "Steel Highway Railcams",
       "lastCheckedAt": "2026-09-08T22:12:56.447Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.235Z"
+      "lastAttemptAt": "2026-12-03T19:29:42.963Z"
     },
     {
       "id": "fort-madison-rail",
@@ -1790,7 +1790,7 @@
       "broadcaster": "Virtual Railfan",
       "lastCheckedAt": "2026-09-08T22:12:56.363Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.236Z"
+      "lastAttemptAt": "2026-12-03T19:29:42.963Z"
     },
     {
       "id": "helsinki-port",
@@ -1821,7 +1821,7 @@
       "broadcaster": "Port of Helsinki",
       "lastCheckedAt": "2026-09-08T22:12:56.500Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.236Z"
+      "lastAttemptAt": "2026-12-03T19:29:42.963Z"
     },
     {
       "id": "dublin-port",
@@ -1852,7 +1852,7 @@
       "broadcaster": "Dublin Port",
       "lastCheckedAt": "2026-09-08T22:12:57.299Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.430Z"
+      "lastAttemptAt": "2026-12-03T19:29:43.994Z"
     },
     {
       "id": "friday-harbor",
@@ -1883,7 +1883,7 @@
       "broadcaster": "Port of Friday Harbor",
       "lastCheckedAt": "2026-09-08T22:12:57.157Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.431Z"
+      "lastAttemptAt": "2026-12-03T19:29:43.994Z"
     },
     {
       "id": "geiranger-fjord",
@@ -1913,7 +1913,7 @@
       "broadcaster": "Geirangerfjord cruise port",
       "lastCheckedAt": "2026-09-08T22:12:57.217Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.431Z"
+      "lastAttemptAt": "2026-12-03T19:29:43.994Z"
     },
     {
       "id": "nuuk-port",
@@ -1943,7 +1943,7 @@
       "broadcaster": "Sikuki",
       "lastCheckedAt": "2026-09-08T22:12:57.223Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.432Z"
+      "lastAttemptAt": "2026-12-03T19:29:43.994Z"
     },
     {
       "id": "newcastle-port",
@@ -1973,7 +1973,7 @@
       "broadcaster": "Port of Newcastle",
       "lastCheckedAt": "2026-09-08T22:12:57.206Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.432Z"
+      "lastAttemptAt": "2026-12-03T19:29:43.994Z"
     },
     {
       "id": "rotterdam-port",
@@ -2003,7 +2003,7 @@
       "broadcaster": "Port of Rotterdam",
       "lastCheckedAt": "2026-09-08T22:12:57.293Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.433Z"
+      "lastAttemptAt": "2026-12-03T19:29:43.994Z"
     },
     {
       "id": "duluth-canal",
@@ -2034,7 +2034,7 @@
       "broadcaster": "Duluth Harbor Cam",
       "lastCheckedAt": "2026-09-08T22:12:58.092Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.636Z"
+      "lastAttemptAt": "2026-12-03T19:29:45.511Z"
     },
     {
       "id": "lanzarote-airport",
@@ -2064,7 +2064,7 @@
       "broadcaster": "LanzaroteWebcam",
       "lastCheckedAt": "2026-09-08T22:12:58.012Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.637Z"
+      "lastAttemptAt": "2026-12-03T19:29:45.511Z"
     },
     {
       "id": "haneda-airport",
@@ -2094,7 +2094,7 @@
       "broadcaster": "Nippon Television News Japan",
       "lastCheckedAt": "2026-09-08T22:12:57.915Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.637Z"
+      "lastAttemptAt": "2026-12-03T19:29:45.511Z"
     },
     {
       "id": "taoyuan-airport",
@@ -2124,7 +2124,7 @@
       "broadcaster": "遊桃園 Taoyuan Travel",
       "lastCheckedAt": "2026-09-08T22:12:57.978Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.638Z"
+      "lastAttemptAt": "2026-12-03T19:29:45.512Z"
     },
     {
       "id": "maho-airport",
@@ -2155,7 +2155,7 @@
       "broadcaster": "Flightradar24",
       "lastCheckedAt": "2026-09-08T22:12:57.855Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.638Z"
+      "lastAttemptAt": "2026-12-03T19:29:45.512Z"
     },
     {
       "id": "aruba-eagle-beach",
@@ -2186,7 +2186,7 @@
       "broadcaster": "SHOWME Caribbean",
       "lastCheckedAt": "2026-09-08T22:12:57.905Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.639Z"
+      "lastAttemptAt": "2026-12-03T19:29:45.512Z"
     },
     {
       "id": "curacao-mambo-beach",
@@ -2216,7 +2216,7 @@
       "broadcaster": "SHOWME Caribbean",
       "lastCheckedAt": "2026-10-30T22:15:29.129Z",
       "verifiedAt": "2026-10-30",
-      "lastAttemptAt": "2026-12-02T15:04:44.852Z"
+      "lastAttemptAt": "2026-12-03T19:29:46.254Z"
     },
     {
       "id": "bvi-white-bay",
@@ -2247,7 +2247,7 @@
       "broadcaster": "Soggy Dollar",
       "lastCheckedAt": "2026-09-08T22:12:58.696Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.853Z"
+      "lastAttemptAt": "2026-12-03T19:29:46.254Z"
     },
     {
       "id": "anguilla-sandy-ground",
@@ -2278,7 +2278,7 @@
       "broadcaster": "Caribbean Webcams",
       "lastCheckedAt": "2026-09-08T22:12:58.766Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.853Z"
+      "lastAttemptAt": "2026-12-03T19:29:46.254Z"
     },
     {
       "id": "hollywood-beach",
@@ -2309,7 +2309,7 @@
       "broadcaster": "City of Hollywood",
       "lastCheckedAt": "2026-09-08T22:12:58.726Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.854Z"
+      "lastAttemptAt": "2026-12-03T19:29:46.254Z"
     },
     {
       "id": "siesta-key",
@@ -2339,7 +2339,7 @@
       "broadcaster": "SIESTA BEACH LIVE",
       "lastCheckedAt": "2026-09-08T22:12:58.761Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.854Z"
+      "lastAttemptAt": "2026-12-03T19:29:46.254Z"
     },
     {
       "id": "la-venice-beach",
@@ -2370,7 +2370,7 @@
       "broadcaster": "Teleport.camera",
       "lastCheckedAt": "2026-09-08T22:12:58.677Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:44.855Z"
+      "lastAttemptAt": "2026-12-03T19:29:46.254Z"
     },
     {
       "id": "levi-ski",
@@ -2401,7 +2401,7 @@
       "broadcaster": "Levi Ski Resort",
       "lastCheckedAt": "2026-09-08T22:12:59.459Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:45.077Z"
+      "lastAttemptAt": "2026-12-03T19:29:47.105Z"
     },
     {
       "id": "kilauea-volcano",
@@ -2431,7 +2431,7 @@
       "broadcaster": "USGS",
       "lastCheckedAt": "2026-09-08T22:12:59.332Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:45.078Z"
+      "lastAttemptAt": "2026-12-03T19:29:47.105Z"
     },
     {
       "id": "mayon-volcano",
@@ -2461,7 +2461,7 @@
       "broadcaster": "afarTV",
       "lastCheckedAt": "2026-09-08T22:12:59.461Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:45.078Z"
+      "lastAttemptAt": "2026-12-03T19:29:47.105Z"
     },
     {
       "id": "fairbanks-aurora",
@@ -2491,7 +2491,7 @@
       "broadcaster": "Explore Northern Lights & Nature Meditation Cams",
       "lastCheckedAt": "2026-09-08T22:12:59.539Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:45.078Z"
+      "lastAttemptAt": "2026-12-03T19:29:47.105Z"
     },
     {
       "id": "kilpisjarvi-aurora",
@@ -2521,12 +2521,12 @@
       "broadcaster": "Starlapland / Samuli Korvanen",
       "lastCheckedAt": "2026-09-08T22:12:59.385Z",
       "verifiedAt": "2026-09-08",
-      "lastAttemptAt": "2026-12-02T15:04:45.079Z"
+      "lastAttemptAt": "2026-12-03T19:29:47.105Z"
     }
   ],
   "lastUpdatedAt": "2026-11-27T01:41:33.259Z",
-  "lastAttemptAt": "2026-12-02T15:04:42.115Z",
-  "nextUpdateAt": "2026-12-02T18:17:00.000Z",
+  "lastAttemptAt": "2026-12-03T19:29:32.908Z",
+  "nextUpdateAt": "2026-12-04T18:17:00.000Z",
   "updating": false,
   "progress": 0,
   "failedChecks": 83,
